@@ -1,0 +1,17 @@
+.env
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.vscode/
+
+# Generated local face data and trained artifacts
+dataset/
+models/
+
+# OS files
+Thumbs.db
+.DS_Store

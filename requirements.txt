@@ -1,0 +1,7 @@
+Flask
+bcrypt
+numpy
+opencv-contrib-python
+opencv-python
+psycopg2-binary
+python-dotenv
